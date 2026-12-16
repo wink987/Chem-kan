@@ -1,0 +1,37 @@
+{
+  "max_epochs": 150,
+  "batch_size": 768,
+  "evaluation_batch_size": 128,
+  "optimizer": "SGD",
+  "momentum": 0,
+  "nesterov": false,
+  "scheduler": "none",
+  "grad_clip": 5,
+  "model_kwargs": {
+    "hidden_dim": 320,
+    "pha_hidden_dim": 384,
+    "gine_layers": 3,
+    "dropout": 0.42110985986507277,
+    "kan_grid_size": 7,
+    "kan_grid_range": 5,
+    "num_conformers": 3,
+    "e3fp_bits": 1024,
+    "pha_bits": 4096
+  },
+  "lr": 0.057386931412813695,
+  "weight_decay": 0.0,
+  "class_balance": true,
+  "pos_weight_factor": 1.5599987638110135,
+  "early_stopping": false,
+  "patience": 17,
+  "selection": "validation_auc",
+  "random_state_file": "initial_state.pt",
+  "reproducibility": {
+    "num_threads": 1,
+    "num_interop_threads": 1,
+    "deterministic_algorithms": true,
+    "allow_tf32": false
+  },
+  "split_seed": 0,
+  "split_file": "split_input.csv"
+}
